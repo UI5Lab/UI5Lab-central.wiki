@@ -1,4 +1,4 @@
-This page collects best practice conventions for creating UI5Lab projects
+* This page collects best practice conventions for creating UI5Lab projects
 
 ## Tooling
 
@@ -7,7 +7,7 @@ This page collects best practice conventions for creating UI5Lab projects
 ## Naming
 
 * A UI5Lab project should have a unique namespace separated with "." for UI5 and "-" for npm
- **  e.g. ui5 namespace "ui5lab.browser" and npm package "ui5lab-browser"
+* * e.g. ui5 namespace "ui5lab.browser" and npm package "ui5lab-browser"
 
 >TODO: document additional naming conventions, discussions pending
 
