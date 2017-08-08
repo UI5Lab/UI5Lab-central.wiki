@@ -15,7 +15,7 @@ grunt-openui5	package: npmjs / source code: github
 Each Custom Control Library has its own index.json. This is a small file with descriptions about the Custom Control Library.
 
 ###  2. Edit your index.json
-    code block test
+   code block test
 
 
 {
