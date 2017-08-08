@@ -2,4 +2,4 @@ Welcome to the UI5Lab wiki!
 
 [[Conventions]]
 
-[[Contribute]]
+[[How-to-contribute-your-Custom-Control-Library-to-UI5lab?]]
