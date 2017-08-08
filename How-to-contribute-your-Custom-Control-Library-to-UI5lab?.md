@@ -15,42 +15,39 @@ grunt-openui5	package: npmjs / source code: github
 Each Custom Control Library has its own index.json. This is a small file with descriptions about the Custom Control Library.
 
 ###  2. Edit your index.json
-   code block test
-
-
-{
-    "the.library.namespace": {
-        "icon": "a SAP-Icon e.g. sap-icon://database",
-        "name": "the Library name",
-        "description": "a short description",
-        "source" : "a link to the source code on github",
-        "documentation": "a link to the documentation",
-        "demo": "a link to the demontration webpage",
-        "license": "the license you chose for your Custom Control Library e.g. Apache 2.0",
-        "version": 1.0,
-        "content": {
-            "Your First Custom Control": {
-                "id": "Custom Control ID",
-                "name": "Custom Control name",
-                "type": "control",
-                "version": 1.0,
-                "description": "a short description",
-                "samples": [
-                    {
-                        "id": "ID of first sample",
-                        "name": "sample name 1",
-                        "description": "a short sample description"
-                    },
-                    {
-                        "id": "ID of second sample",
-                        "name": "sample name 2",
-                        "description": "a short sample description"
-                    }
-                ]
+    {
+        "the.library.namespace": {
+            "icon": "a SAP-Icon e.g. sap-icon://database",
+            "name": "the Library name",
+            "description": "a short description",
+            "source" : "a link to the source code on github",
+            "documentation": "a link to the documentation",
+            "demo": "a link to the demontration webpage",
+            "license": "the license you chose for your Custom Control Library e.g. Apache 2.0",
+            "version": 1.0,
+            "content": {
+                "Your First Custom Control": {
+                    "id": "Custom Control ID",
+                    "name": "Custom Control name",
+                    "type": "control",
+                    "version": 1.0,
+                    "description": "a short description",
+                    "samples": [
+                        {
+                            "id": "ID of first sample",
+                            "name": "sample name 1",
+                            "description": "a short sample description"
+                        },
+                        {
+                            "id": "ID of second sample",
+                            "name": "sample name 2",
+                            "description": "a short sample description"
+                        }
+                    ]
+                }
             }
         }
     }
-}
 "content" is a substructure describing 1 or more Custom Controls included in the Library.
 Good examples are the index.json of published UI5lab Libraries like [UI5Lab-library-simple](https://github.com/UI5Lab/UI5Lab-library-simple/blob/master/test/ui5lab/geometry/index.json) or [openui5-qrcode](https://github.com/StErMi/openui5-qrcode/blob/master/test/index.json).
 
