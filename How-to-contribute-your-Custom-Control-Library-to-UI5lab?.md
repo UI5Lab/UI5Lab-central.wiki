@@ -1,5 +1,5 @@
 ## Prerequisites
-To contribute your Custom Control Library to UI5lab using the standard tools, you will need the following:
+To contribute your Custom Control library to UI5lab using the standard tools, you will need the following:
 Tool	                         Where to get
 npm	                         Node.js
 GruntJS	                         gruntjs
@@ -12,7 +12,7 @@ grunt-openui5	package: npmjs / source code: github
 3. Generate Pull Request
 
 ### 1. Get your Custom Control ready
-Each Custom Control Library has its own index.json. This is a small file with descriptions about the Custom Control Library.
+Each Custom Control library has its own index.json. This is a small file with descriptions about the Custom Control Library.
 
 ###  2. Edit your index.json
     {
