@@ -4,7 +4,7 @@ Tool	                         Where to get
 npm	                         Node.js
 GruntJS	                         gruntjs
 BowerJS	                         Bower
-grunt-openui5	package: npmjs / source code: github
+grunt-openui5	package: npmjs / source code: GitHub
 
 ## How to Start?
 1. Get your Custom Control ready.
@@ -12,7 +12,11 @@ grunt-openui5	package: npmjs / source code: github
 3. Generate Pull Request
 
 ### 1. Get your Custom Control ready
-Each Custom Control library has its own index.json. This is a small file with descriptions about the Custom Control Library.
+Custom controls need to follow a certain file and library structure to be integrated into UI5Lab.
+This blog post describes all the steps in detail with a practical example:
+[Custom Control 101 by @stermi](https://medium.com/@stermi/custom-control-101-sapui5-openui5-tipoftheday-customcontrol-fd51a85bbed3)
+
+When you are ready with your control implementation you can add metadata to integrate it with UI5Lab browser. Each Custom Control library has its own index.json. This is a small file with descriptions about the Custom Control library. 
 
 ###  2. Edit your index.json
     {
@@ -20,9 +24,9 @@ Each Custom Control library has its own index.json. This is a small file with de
             "icon": "a SAP-Icon e.g. sap-icon://database",
             "name": "the Library name",
             "description": "a short description",
-            "source" : "a link to the source code on github",
+            "source" : "a link to the source code on GitHub",
             "documentation": "a link to the documentation",
-            "demo": "a link to the demontration webpage",
+            "demo": "a link to the demonstration webpage",
             "license": "the license you chose for your Custom Control Library e.g. Apache 2.0",
             "version": 1.0,
             "content": {
