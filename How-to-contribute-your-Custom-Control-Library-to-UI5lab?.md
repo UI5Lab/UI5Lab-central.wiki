@@ -6,6 +6,10 @@ GruntJS	                         gruntjs
 BowerJS	                         Bower
 grunt-openui5	package: npmjs / source code: GitHub
 
+Seperate from this wiki, you can also follow these two blogs to create your own UI5Lab library and add it to UI5Lab:
+* Create a UI5 Library for UI5Lab: [https://blogs.sap.com/2018/03/02/create-your-own-ui5-library-for-ui5lab/](https://blogs.sap.com/2018/03/02/create-your-own-ui5-library-for-ui5lab/)
+* Add your UI5 Library to UI5Lab: [https://blogs.sap.com/2018/03/02/add-your-ui5-library-to-ui5lab/](https://blogs.sap.com/2018/03/02/add-your-ui5-library-to-ui5lab/)
+
 ## How to Start?
 1. Get your Custom Control ready.
 2. Edit your index.json
