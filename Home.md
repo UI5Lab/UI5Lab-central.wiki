@@ -1,4 +1,4 @@
-Welcome to the UI5Lab wiki!
+Welcome to the UI5Lab Wiki!
 
 [[Conventions]]
 
