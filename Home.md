@@ -1,3 +1,12 @@
+Outdated, please read the [README.md](https://github.com/UI5Lab/UI5Lab-central) instead
+
+***
+
+this will be deleted soon...
+
+***
+
+
 Welcome to the UI5Lab Wiki!
 
 [[Conventions]]
